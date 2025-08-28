@@ -1,0 +1,6 @@
+@ThinkBridgeDemo_HostAddress = http://localhost:5149
+
+GET {{ThinkBridgeDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
